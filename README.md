@@ -1,9 +1,15 @@
+<p align="center">
+  <img src="media/icon.png" alt="Feather Data Viewer" width="200">
+</p>
+
 # Feather Viewer
 
 View Apache Feather and Arrow IPC files directly in VS Code with schema inspection and paginated data tables.
 
 ![VS Code](https://img.shields.io/badge/VS%20Code-1.85%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+![Feather Data Viewer](media/demo.png)
 
 ## Features
 
@@ -42,8 +48,8 @@ The viewer displays:
 ### Setup
 
 ```bash
-git clone https://github.com/<your-username>/feather-viewer.git
-cd feather-viewer
+git clone https://github.com/Ankvik-Tech-Labs/Feather.git
+cd Feather
 pnpm install
 ```
 

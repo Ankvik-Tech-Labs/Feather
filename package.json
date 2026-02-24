@@ -1,10 +1,15 @@
 {
   "name": "feather-viewer",
-  "displayName": "Feather Viewer",
+  "displayName": "Feather Data Viewer",
   "description": "View Apache Feather and Arrow IPC files directly in VS Code with schema inspection and paginated data tables.",
   "version": "0.0.1",
-  "publisher": "avik",
+  "publisher": "aviksaikat",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ankvik-Tech-Labs/Feather"
+  },
+  "icon": "media/icon.png",
   "engines": {
     "vscode": "^1.85.0"
   },
