@@ -72,6 +72,16 @@ Install the `.vsix` manually via:
 code --install-extension feather-viewer-*.vsix
 ```
 
+### Install Locally After Changes
+
+After making code changes, rebuild and reinstall in one go:
+
+```bash
+pnpm run build && npx vsce package --no-dependencies && code --install-extension feather-viewer-*.vsix
+```
+
+Then reload VS Code (`Cmd+Shift+P` → `Developer: Reload Window`) to pick up the new version.
+
 ## Requirements
 
 - VS Code 1.85 or later
