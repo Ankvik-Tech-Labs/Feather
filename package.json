@@ -1,0 +1,75 @@
+{
+  "name": "feather-viewer",
+  "displayName": "Feather Viewer",
+  "description": "View Apache Feather and Arrow IPC files directly in VS Code with schema inspection and paginated data tables.",
+  "version": "0.0.1",
+  "publisher": "avik",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Data Science",
+    "Visualization",
+    "Other"
+  ],
+  "keywords": [
+    "feather",
+    "arrow",
+    "ipc",
+    "data",
+    "viewer",
+    "table",
+    "columnar"
+  ],
+  "activationEvents": [
+    "onCustomEditor:featherViewer.featherFile"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "featherViewer.featherFile",
+        "displayName": "Feather Viewer",
+        "selector": [
+          {
+            "filenamePattern": "*.feather"
+          },
+          {
+            "filenamePattern": "*.ftr"
+          },
+          {
+            "filenamePattern": "*.arrow"
+          },
+          {
+            "filenamePattern": "*.ipc"
+          }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node esbuild.js --production",
+    "watch": "node esbuild.js --watch",
+    "typecheck": "tsc --noEmit",
+    "package": "pnpm run build && vsce package --no-dependencies",
+    "vscode:prepublish": "pnpm run build"
+  },
+  "dependencies": {
+    "apache-arrow": "^21.1.0",
+    "fzstd": "^0.1.1",
+    "lz4js": "^0.2.0"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.7.1",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.7.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

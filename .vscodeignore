@@ -1,0 +1,13 @@
+node_modules/
+src/**
+!src/webview/styles.css
+test/
+dist/**/*.js.map
+tsconfig.json
+esbuild.js
+.gitignore
+.vscode/
+.claude/
+docs/
+pnpm-lock.yaml
+pnpm-workspace.yaml
